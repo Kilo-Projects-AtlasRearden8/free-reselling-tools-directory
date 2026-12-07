@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Reselling Tools Directory &mdash; Asdale Dynamics, LLC</title>
+<meta name="description" content="Free, categorized directory of no-account, no-API-key tools for eBay and Amazon resellers: listing templates, fee calculators, photo editors, and price trackers, with a printable checklist.">
+<style>
+  :root {
+    --ink: #1f2937;
+    --muted: #4b5563;
+    --paper: #ffffff;
+    --panel: #f9fafb;
+    --line: #e5e7eb;
+    --accent: #b45309;
+    --accent-soft: #fdf4e3;
+    --green: #15803d;
+    --green-soft: #f0fdf4;
+    --border-radius: 8px;
+  }
+
+  * { box-sizing: border-box; }
+  html { line-height: 1.5; }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    margin: 0;
+    padding: 0;
+  }
+
+  .shell {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 2rem 1rem 4rem;
+  }
+
+  header {
+    border-bottom: 2px solid var(--line);
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    padding: 0.15rem 0.5rem;
+    border: 1px solid var(--accent-soft);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    margin-bottom: 0.5rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin: 0 0 0.25rem;
+    letter-spacing: -0.01em;
+  }
+
+  h2 {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin: 0 0 0.5rem;
+    color: var(--accent);
+  }
+
+  p { margin: 0 0 1rem; color: var(--muted); }
+
+  .credit {
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.875rem;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .credit a { color: var(--ink); text-decoration: underline; }
+
+  .intro {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--border-radius);
+    padding: 1.25rem;
+    margin-bottom: 2rem;
+  }
+
+  .intro ul { margin: 0.5rem 0 0; padding-left: 1.25rem; color: var(--muted); }
+  .intro li { margin-bottom: 0.25rem; }
+
+  nav {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 1rem;
+  }
+
+  nav a {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid var(--line);
+    border-radius: var(--border-radius);
+    background: var(--paper);
+  }
+
+  nav a:hover, nav a:focus { background: var(--accent-soft); border-color: var(--accent); outline: none; }
+
+  nav a.active {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+
+  section.category {
+    margin-bottom: 2.5rem;
+  }
+
+  section.category h2 {
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .count {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--muted);
+    background: var(--panel);
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+  }
+
+  th {
+    text-align: left;
+    font-weight: 600;
+    color: var(--muted);
+    border-bottom: 2px solid var(--line);
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  td {
+    border-bottom: 1px solid var(--line);
+    padding: 0.625rem 0.75rem;
+    vertical-align: top;
+  }
+
+  tr:last-child td { border-bottom: none; }
+
+  .tool { font-weight: 700; color: var(--ink); }
+  .platform {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.1rem 0.45rem;
+    border-radius: 4px;
+  }
+  .platform-ebay { background: #dbeafe; color: #1e40af; }
+  .platform-amazon { background: #dcfce7; color: #166534; }
+  .platform-both { background: #e0e7ff; color: #3730a3; }
+
+  .yes { color: var(--green); font-weight: 700; }
+  .no { color: var(--ink); font-weight: 600; }
+
+  a { color: var(--accent); text-decoration: underline; }
+  a:hover { text-decoration: none; }
+
+  .note {
+    font-size: 0.875rem;
+    color: var(--muted);
+    margin-top: 0.25rem;
+  }
+
+  /* Printable checklist */
+  .checklist {
+    page-break-inside: avoid;
+    background: var(--panel);
+    border: 2px solid var(--line);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .checklist h2 { margin-top: 0; }
+  .checklist ol { margin: 0.75rem 0 0.5rem; padding-left: 1.25rem; }
+  .checklist li { margin-bottom: 0.45rem; }
+  .checklist label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    cursor: pointer;
+  }
+  .checklist input {
+    margin-top: 0.12rem;
+    flex-shrink: 0;
+    accent-color: var(--accent);
+  }
+
+  .blank-line {
+    height: 1.1rem;
+    border-bottom: 1px solid var(--line);
+    margin: 0.35rem 0;
+  }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.875rem;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  /* Print */
+  @media print {
+    body { background: #ffffff; color: #000000; }
+    .shell { padding: 0; }
+    header, nav, footer { display: none !important; }
+    .tag { display: none; }
+    a { text-decoration: none; color: #000000; }
+    .checklist { background: #ffffff; border: 1px solid #000000; }
+    .platform { color: #000000; border: 1px solid #000000; }
+    tr { page-break-inside: avoid; }
+    section.category { page-break-inside: avoid; }
+    @page { margin: 1.5cm; }
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header>
+    <div>
+      <span class="tag">Freebies &middot; No account &middot; No API keys</span>
+      <h1>Free Reselling Tools Directory</h1>
+      <p style="margin:0;">Listing templates, fee calculators, photo editors, and price trackers for eBay and Amazon resellers &mdash; categorized, with a printable checklist.</p>
+    </div>
+    <div class="credit">
+      Published by <strong>Asdale Dynamics, LLC</strong> &middot; <a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a>
+    </div>
+  </header>
+
+  <div class="intro">
+    <p style="margin:0 0 0.5rem;"><strong>Who this is for:</strong> eBay and Amazon resellers who want free tools instead of paid seller software or spreadsheets.</p>
+    <ul>
+      <li><strong>No account required</strong> to use this directory.</li>
+      <li><strong>No API keys</strong> needed for anything listed here.</li>
+      <li><strong>Free tiers</strong> only &mdash; every tool has a genuinely free option.</li>
+      <li><strong>Printable checklist</strong> at the bottom &mdash; press Ctrl+P (or Cmd+P) to print or save as PDF.</li>
+    </ul>
+  </div>
+
+  <nav>
+    <a href="#listing-templates" class="active">Listing templates</a>
+    <a href="#fee-calculators">Fee calculators</a>
+    <a href="#photo-editors">Photo editors</a>
+    <a href="#price-trackers">Price trackers</a>
+    <a href="#checklist">Printable checklist</a>
+  </nav>
+
+  <section class="category" id="listing-templates">
+    <h2><span>&#128218;</span> Listing templates <span class="count">5 tools</span></h2>
+    <table>
+      <thead>
+        <tr><th>Tool</th><th>Platform</th><th>What it is</th><th>Best for</th><th>Free?</th><th>Account?</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://www.ebay.com/sellerhub" target="_blank" rel="noopener" class="tool">eBay Seller Hub listing help</a></td>
+          <td><span class="platform platform-ebay">eBay</span></td>
+          <td>eBay's own step-by-step listing guidance and listing-structure reference.</td>
+          <td>Learning how eBay wants listings built before you copy a template.</td>
+          <td><span class="yes">Yes</span></td>
+          <td><span class="no">No</span> to read help pages</td>
+        </tr>
+        <tr>
+          <td><a href="https://www.youtube.com/@AmazonSellerUniversity" target="_blank" rel="noopener" class="tool">Amazon Seller University (YouTube)</a></td>
+          <td><span class="platform platform-amazon">Amazon</span></td>
+          <td>Free Amazon video walkthroughs on creating listings, titles, bullets, and images.</td>
+          <td>Seeing an Amazon listing built from scratch, step by step.</td>
+          <td><span class="yes">Yes</span></td>
+          <td><span class="no">No</span></td>
+        </tr>
+        <tr>
+          <td><a href="https://inkfrog.com" target="_blank" rel="noopener" class="tool">InkFrog</a></td>
+          <td><span class="platform platform-both">Both</span></td>
+          <td>Listing manager with free listing templates you can adapt for eBay and Amazon.</td>
+          <td>Reusable listing templates across both marketplaces.</td>
+          <td><span class="yes">Free tier</span></td>
+          <td><span class="no">No</span> to browse templates</td>
+        </tr>
+        <tr>
+          <td><a href="https://www.sellbrite.com" target="_blank" rel="noopener" class="tool">Sellbrite listing templates</a></td>
+          <td><span class="platform platform-both">Both</span></td>
+          <td>Multi-channel listing tool with free template guidance for marketplace listings.</td>
+          <td>One listing template pushed to eBay, Amazon, and more.</td>
+          <td><span class="yes">Free trial / tier</span></td>
+          <td><span class="yes">Yes</span> (free trial)</td>
+        </tr>
+        <tr>
+          <td><a href="https://www.canva.com" target="_blank" rel="noopener" class="tool">Canva listing-image templates</a></td>
+          <td><span class="platform platform-both">Both</span></td>
+          <td>Free graphic templates sized for eBay and Amazon listing images.</td>
+          <td>Making listing photos look professional without a designer.</td>
+          <td><span class="yes">Free tier</span></td>
+          <td><span class="yes">Yes</span> (free account)</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">Tip: copy a template into a plain-text document first, then paste it into your marketplace listing &mdash; marketplace editors sometimes strip formatting from web copies.</p>
+  </section>
+
+  <section class="category" id="fee-calculators">
+    <h2><span>&#128176;</span> Fee calculators <span class="count">4 tools</span></h2>
+    <table>
+      <thead>
+        <tr><th>Tool</th><th>Platform</th><th>What it is</th><th>Best for</th><th>Free?</th><th>Account?</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://www.junglescout.com/sellers/fba-calculator/" target="_blank" rel="noopener" class="tool">Jungle Scout FBA Calculator</a></td>
+          <td><span class="platform platform-amazon">Amazon</span></td>
+          <td>Free Amazon FBA fee and profit estimator.</td>
+          <td>Checking Amazon profit before you buy inventory.</td>
+          <td><span class="yes">Yes</span></td>
+          <td><span class="no">No</span></td>
+        </tr>
+        <tr>
+          <td><a href="https://www.helium10.com/tools/fba-fees-calculator" target="_blank" rel="noopener" class="tool">Helium 10 FBA Fees Calculator</a></td>
+          <td><span class="platform platform-amazon">Amazon</span></td>
+          <td>Free Amazon referral + FBA fee calculator.</td>
+          <td>Quick Amazon fee checks without installing anything.</td>
+          <td><span class="yes">Yes</span></td>
+          <td><span class="no">No</span></td>
+        </tr>
+        <tr>
+          <td><a href="https://www.inkfrog.com/resources/ebay-fee-calculator" target="_blank" rel="noopener" class="tool">InkFrog eBay Fee Calculator</a></td>
+          <td><span class="platform platform-ebay">eBay</span></td>
+          <td>Free eBay final-value and insertion fee estimator.</td>
+          <td>Knowing eBay fees before you list.</td>
+          <td><span class="yes">Yes</span></td>
+          <td><span class="no">No</span></td>
+        </tr>
+        <tr>
+          <td><a href="https://services.amazon.com/fulfillment-by-amazon/pricing/calculator" target="_blank" rel="noopener" class="tool">Amazon FBA Revenue Calculator</a></td>
+          <td><span class="platform platform-amazon">Amazon</span></td>
+          <td>Amazon's own FBA revenue and fee calculator.</td>
+          <td>Official Amazon fee numbers straight from the source.</td>
+          <td><span class="yes">Yes</span></td>
+          <td><span class="yes">Often</span> (sign-in may be required)</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">Fee calculators are estimates. Always confirm the final fee in your seller dashboard before you price an item.</p>
+  </section>
+
+  <section class="category" id="photo-editors">
+    <h2><span>&#128247;</span> Photo editors <span class="count">4 tools</span></h2>
+    <table>
+      <thead>
+        <tr><th>Tool</th><th>Platform</th><th>What it is</th><th>Best for</th><th>Free?</th><th>Account?</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://photopea.com" target="_blank" rel="noopener" class="tool">Photopea</a></td>
+          <td><span class="platform platform-both">Both</span></td>
+          <td>Free browser-based image editor (Photoshop-like) with layers and exports.</td>
+          <td>Editing reseller product photos without installing software.</td>
+          <td><span class="yes">Yes</span></td>
+          <td><span class="no">No</span></td>
+        </tr>
+        <tr>
+          <td><a href="https://www.gimp.org" target="_blank" rel="noopener" class="tool">GIMP</a></td>
+          <td><span class="platform platform-both">Both</span></td>
+          <td>Free, open-source desktop image editor.</td>
+          <td>Batch-editing and advanced retouching on your own computer.</td>
+          <td><span class="yes">Yes</span></td>
+          <td><span class="no">No</span></td>
+        </tr>
+        <tr>
+          <td><a href="https://remove.bg" target="_blank" rel="noopener" class="tool">Remove.bg</a></td>
+          <td><span class="platform platform-both">Both</span></td>
+          <td>Free automatic background remover for product photos.</td>
+          <td>Clean white backgrounds for eBay and Amazon main images.</td>
+          <td><span class="yes">Free tier</span></td>
+          <td><span class="no">No</span> (standard resolution)</td>
+        </tr>
+        <tr>
+          <td><a href="https://squoosh.app" target="_blank" rel="noopener" class="tool">Squoosh</a></td>
+          <td><span class="platform platform-both">Both</span></td>
+          <td>Free image compressor from Google, runs in your browser.</td>
+          <td>Shrinking photo file sizes for faster marketplace uploads.</td>
+          <td><span class="yes">Yes</span></td>
+          <td><span class="no">No</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">Amazon and eBay both prefer clean, well-lit product photos on white backgrounds. Compress before you upload so listings load fast for buyers.</p>
+  </section>
+
+  <section class="category" id="price-trackers">
+    <h2><span>&#128189;</span> Price trackers <span class="count">4 tools</span></h2>
+    <table>
+      <thead>
+        <tr><th>Tool</th><th>Platform</th><th>What it is</th><th>Best for</th><th>Free?</th><th>Account?</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://camelcamelcamel.com" target="_blank" rel="noopener" class="tool">CamelCamelCamel</a></td>
+          <td><span class="platform platform-amazon">Amazon</span></td>
+          <td>Free Amazon price-history tracker with price-drop alerts.</td>
+          <td>Seeing whether an Amazon price is a real deal before you buy to resell.</td>
+          <td><span class="yes">Yes</span></td>
+          <td><span class="no">No</span> (optional for alerts)</td>
+        </tr>
+        <tr>
+          <td><a href="https://keepa.com" target="_blank" rel="noopener" class="tool">Keepa</a></td>
+          <td><span class="platform platform-amazon">Amazon</span></td>
+          <td>Amazon price-history charts and sales-rank data.</td>
+          <td>Deep Amazon pricing history for sourcing decisions.</td>
+          <td><span class="yes">Free tier</span></td>
+          <td><span class="yes">Yes</span> (free account)</td>
+        </tr>
+        <tr>
+          <td><a href="https://www.ebay.com" target="_blank" rel="noopener" class="tool">eBay Sold Listings</a></td>
+          <td><span class="platform platform-ebay">eBay</span></td>
+          <td>eBay's built-in "Sold items" filter shows what things actually sold for.</td>
+          <td>Real eBay sale prices, not just asking prices.</td>
+          <td><span class="yes">Yes</span></td>
+          <td><span class="no">No</span> to view sold listings</td>
+        </tr>
+        <tr>
+          <td><a href="https://terapeak.com" target="_blank" rel="noopener" class="tool">Terapeak (eBay research)</a></td>
+          <td><span class="platform platform-ebay">eBay</span></td>
+          <td>eBay's market-research tool for sell-through rates and pricing.</td>
+          <td>Deciding what to sell on eBay based on real sales data.</td>
+          <td><span class="yes">Free with limits</span></td>
+          <td><span class="yes">Yes</span> (eBay account)</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">Track prices for a few days before buying inventory. A listing that's high-priced isn't necessarily selling &mdash; check sold history, not just active listings.</p>
+  </section>
+
+  <section class="checklist" id="checklist">
+    <h2><span>&#9744;</span> Printable reseller toolkit checklist</h2>
+    <p class="note">Print this page (Ctrl+P / Cmd+P) and check items off as you set up your free reselling stack.</p>
+    <ol>
+      <li><label><input type="checkbox"> Bookmark the fee calculators you'll use for each marketplace.</label></li>
+      <li><label><input type="checkbox"> Save one listing template per marketplace to reuse.</label></li>
+      <li><label><input type="checkbox"> Set up a photo editor and image compressor for listing photos.</label></li>
+      <li><label><input type="checkbox"> Check price history on at least three items before your next inventory purchase.</label></li>
+      <li><label><input type="checkbox"> Record your estimated fees in a spreadsheet before listing each item.</label></li>
+      <li><label><input type="checkbox"> Take listing photos on a white background and compress them before upload.</label></li>
+    </ol>
+    <p style="margin-top:1rem;"><strong>Notes:</strong></p>
+    <div class="blank-line"></div>
+    <div class="blank-line"></div>
+    <div class="blank-line"></div>
+  </section>
+
+  <footer>
+    <span>Created by <strong>Asdale Dynamics, LLC</strong></span>
+    <span><a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a></span>
+    <span>&middot; MIT License &middot; Copyright (c) 2026 Asdale Dynamics, LLC</span>
+  </footer>
+</div>
+</body>
+</html>

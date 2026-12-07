@@ -1,0 +1,15 @@
+{
+  "name": "free-reselling-tools-directory",
+  "version": "1.0.0",
+  "description": "Free, categorized directory of no-account, no-API-key tools for eBay and Amazon resellers, by Asdale Dynamics, LLC.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "license": "MIT"
+}
